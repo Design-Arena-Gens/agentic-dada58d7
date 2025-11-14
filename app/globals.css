@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --htb-green: #9fef00;
+  --htb-dark-bg: #141d2f;
+  --htb-card-bg: #1a2332;
+  --htb-darker: #0f1620;
+  --htb-border: #2d3748;
+}
+
+body {
+  background-color: var(--htb-dark-bg);
+  color: white;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
